@@ -1,0 +1,12 @@
+{
+  "name": "astraeye-labs",
+  "description": "Plugins from AstraEye Labs: AI research on U.S. stocks, ETFs and crypto through its remote MCP server.",
+  "owner": { "name": "AstraEye Labs LLC", "url": "https://astraeyelabs.io" },
+  "plugins": [
+    {
+      "name": "astraeye-earnings-preview",
+      "source": "./plugins/astraeye-earnings-preview",
+      "description": "Earnings preview for a U.S. stock from AstraEye Labs research: next report date, past post-earnings moves, settle times and a forecast of move size, never direction."
+    }
+  ]
+}
