@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "astraeye-labs": {
+      "type": "http",
+      "url": "https://astraeyelabs.io/mcp"
+    }
+  }
+}

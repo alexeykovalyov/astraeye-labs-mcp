@@ -1,0 +1,11 @@
+{
+  "name": "astraeye-earnings-preview",
+  "displayName": "AstraEye Earnings Preview",
+  "version": "1.0.0",
+  "description": "Earnings preview for a U.S. stock from AstraEye Labs research: the next report date, how far the stock moved after past reports, how long each move took to settle, and a forecast of how much its price may move, never which way. Informational research, not investment advice.",
+  "author": { "name": "AstraEye Labs LLC", "url": "https://astraeyelabs.io" },
+  "homepage": "https://astraeyelabs.io/guides/earnings-preview-in-chatgpt-and-claude",
+  "repository": "https://github.com/alexeykovalyov/astraeye-labs-mcp",
+  "license": "MIT",
+  "keywords": ["earnings preview", "earnings", "stocks", "earnings calendar", "research"]
+}

@@ -83,6 +83,17 @@ discussion, the conclusion, the prepared questions and answers and, where a repo
 never returns a report's charts, tables or data fields; those stay in AstraEye Labs, and each report links to its
 page there.
 
+## Earnings preview plugin for Claude
+
+[`plugins/astraeye-earnings-preview`](plugins/astraeye-earnings-preview) is a Claude plugin: one skill,
+`earnings-preview`, and this connector. Ask "Prepare an earnings preview for Nvidia from AstraEye Labs." and Claude
+reads the stock's next report date (announced or projected), its moves after past reports, how long each took to
+settle and the Volatility Outlook, from the member's Earnings Radar reports. In Claude Code:
+
+```
+/plugin install astraeye-earnings-preview --marketplace alexeykovalyov/astraeye-labs-mcp
+```
+
 ## Tools
 
 Read tools (scope `research:read`):
