@@ -59,7 +59,8 @@ its own in AstraEye Labs settings.
 
 **Who can connect.** Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
 jurisdiction). On the free plan the connector serves the member's own reports, the public research library,
-`find_assets` and Earnings Radar; every other tool answers that it is not available on the current plan. The full
+the analysis catalog (`list_analyses`, `get_analysis`), `find_assets` and Earnings Radar; every other tool answers
+that it is not available on the current plan. The full
 set of tools needs the Space Analyst plan or above. New accounts start with a 7-day trial with no card. Current
 plans: [astraeyelabs.io/subscribe](https://astraeyelabs.io/subscribe).
 
@@ -104,7 +105,7 @@ Read tools (scope `research:read`):
 | `list_research_reports` | The member's finished reports, newest first, with each report's page |
 | `get_research_report` | The written summary of one finished report, with its disclosures |
 | `get_report_methodology` | How each analysis in a report works, in the run's own words |
-| `list_analyses` | The analyses AstraEye can run: scientist, asset class, what it does, the plan it is on |
+| `list_analyses` | The analyses AstraEye can run: scientist, asset class, what it does, the questions it answers where stated, the plan it is on |
 | `get_analysis` | One analysis in full, including its methodology and what it cannot support |
 | `list_templates` | Prebuilt research templates and the analyses each combines |
 | `get_template` | One template in full: the analyses it runs, in order |
