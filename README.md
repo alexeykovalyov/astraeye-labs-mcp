@@ -42,22 +42,19 @@ Guides:
 and
 [Stocks, ETFs and crypto in one AI research report](https://astraeyelabs.io/guides/stocks-and-crypto-in-one-report).
 
-## Connect it
+## Who can use it
 
-How to connect it from Claude, ChatGPT, Gemini, Perplexity or Grok is described at
-[astraeyelabs.io/research-api](https://astraeyelabs.io/research-api). A connection is separate from a personal
-API token and can be disconnected on its own in AstraEye Labs settings.
-
-**Who can connect.** Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
+Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
 jurisdiction). On the free plan the connector serves the member's own reports, the public research library,
 the analysis catalog (`list_analyses`, `get_analysis`), `find_assets` and Earnings Radar; every other tool answers
 that it is not available on the current plan. The full
 set of tools needs the Space Analyst plan or above. New accounts start with a 7-day trial with no card. Current
-plans: [astraeyelabs.io/subscribe](https://astraeyelabs.io/subscribe).
+plans: [astraeyelabs.io/subscribe](https://astraeyelabs.io/subscribe). It works in Claude, ChatGPT, Gemini,
+Perplexity and Grok: [astraeyelabs.io/research-api](https://astraeyelabs.io/research-api).
 
 ## Use it
 
-Once connected, ask the assistant in your own words. For example:
+Ask the assistant in your own words. For example:
 
 - "Show me my latest AstraEye report on NVDA and what its data sources were."
 - "What does the AstraEye analysis Volatility Outlook measure, and what can it not support?"
@@ -132,7 +129,7 @@ SAGE and action tools (scope `sage:chat`, off by default and chosen on the conse
   Credits only within the daily credit limit the member chose for that connection.
 - Each tool that changes something is marked as an action, so assistants that ask before actions will ask the
   member first.
-- One active connection per assistant. Disconnect it any time in AstraEye Labs settings.
+- One active connection per assistant, which the member can end at any time in AstraEye Labs.
 
 ## About this repository
 
