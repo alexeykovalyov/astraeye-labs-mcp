@@ -89,11 +89,7 @@ page there.
 [`plugins/astraeye-earnings-preview`](plugins/astraeye-earnings-preview) is a Claude plugin: one skill,
 `earnings-preview`, and this connector. Ask "Prepare an earnings preview for Nvidia from AstraEye Labs." and Claude
 reads the stock's next report date (announced or projected), its moves after past reports, how long each took to
-settle and the Volatility Outlook, from the member's Earnings Radar reports. In Claude Code:
-
-```
-/plugin install astraeye-earnings-preview --marketplace alexeykovalyov/astraeye-labs-mcp
-```
+settle and the Volatility Outlook, from the member's Earnings Radar reports. Add it from the Claude plugin directory.
 
 ## Tools
 
