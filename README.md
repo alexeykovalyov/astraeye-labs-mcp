@@ -102,14 +102,16 @@ AstraEye Labs connector and the same `earnings-preview` skill. It has no code of
 
 1. In Grok Bot, open **Connect apps**; in Cursor, open **Customize**. Search for AstraEye Labs and add it, once it is
    listed there.
-2. Sign in to your AstraEye Labs account when it asks, and choose what the connection may do and how many credits a day
-   it may spend. Grok Bot and Cursor share one connection, so connecting in the second replaces the first.
+2. Sign in to your AstraEye Labs account when it asks, and choose what the connection may do. If you allow SAGE chat
+   and actions, set how many credits a day it may spend. Grok Bot and Cursor share one connection, so connecting in the
+   second replaces the first.
 3. Ask, for example: "What does AstraEye's research library have on Microsoft?"
 
 **What it costs.** The plugin is free, and AstraEye Labs charges nothing for installing or connecting it. With a free
 AstraEye Labs plan you can read your reports and the public research library through it. Asking SAGE and starting
-research need a plan above the free one and use Astra Credits from it. The price of a research run is shown first, and
-the run starts only after you agree to it. Each SAGE answer uses credits within the daily limit you set when you connect.
+research need a plan above the free one and use Astra Credits from it, never more in a day than the limit you set. A
+research run is priced before it starts: the app is told to show you the price and to start only after you agree, and a
+run never starts above that price. Whether the app also asks you before each action is set in the app itself.
 
 **What it reads.** Your questions and tool calls go to AstraEye Labs over your own signed-in connection, and what comes
 back is read by the app you use, under your agreement with that app. See the
