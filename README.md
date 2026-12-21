@@ -44,18 +44,9 @@ and
 
 ## Connect it
 
-Each connection is made from the assistant: you add the server URL, sign in to AstraEye Labs when it asks, and
-choose what the assistant may do. A connection is separate from a personal API token and can be disconnected on
-its own in AstraEye Labs settings.
-
-- **Claude**: add a custom connector with the server URL `https://astraeyelabs.io/mcp`.
-- **ChatGPT**: open Plugins, choose the plus button, name it AstraEye, and enter the server URL under Connection.
-  Adding your own plugin can depend on your ChatGPT plan or workspace settings.
-- **Gemini** (web): add AstraEye as a custom app and enter the server URL. Custom apps need a Google AI Pro or
-  Ultra plan.
-- **Perplexity**: open Connectors, choose Custom connector, then Add MCP connector, and enter the server URL. Then
-  open the new connector and choose Add connector. Custom connectors need a Perplexity Pro plan or higher.
-- **Grok**: open Connectors, add a custom connector and enter the server URL.
+How to connect it from Claude, ChatGPT, Gemini, Perplexity or Grok is described at
+[astraeyelabs.io/research-api](https://astraeyelabs.io/research-api). A connection is separate from a personal
+API token and can be disconnected on its own in AstraEye Labs settings.
 
 **Who can connect.** Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
 jurisdiction). On the free plan the connector serves the member's own reports, the public research library,
@@ -89,7 +80,7 @@ page there.
 [`plugins/astraeye-earnings-preview`](plugins/astraeye-earnings-preview) is a Claude plugin: one skill,
 `earnings-preview`, and this connector. Ask "Prepare an earnings preview for Nvidia from AstraEye Labs." and Claude
 reads the stock's next report date (announced or projected), its moves after past reports, how long each took to
-settle and the Volatility Outlook, from the member's Earnings Radar reports. Add it from the Claude plugin directory.
+settle and the Volatility Outlook, from the member's Earnings Radar reports.
 
 ## Tools
 
@@ -145,7 +136,7 @@ SAGE and action tools (scope `sage:chat`, off by default and chosen on the conse
 
 ## About this repository
 
-This repository holds documentation, the server's registry metadata (`server.json`) and the plugins in `plugins/`.
+This repository holds documentation, the server's registry metadata and the plugins in `plugins/`.
 The server itself runs at `https://astraeyelabs.io/mcp`; its source is not published here.
 
 ## License

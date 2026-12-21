@@ -6,9 +6,10 @@ An earnings preview here is research on one U.S. stock before its earnings repor
 
 ## Use it
 
-1. Add the plugin from the Claude plugin directory, then connect its AstraEye Labs connector and sign in to your AstraEye Labs account when it asks. An account is needed; a free plan is available.
-2. Ask, for example: "Prepare an earnings preview for Nvidia from AstraEye Labs."
-3. Claude looks the stock up, reads your earnings calendar, and reads the newest Earnings Radar report for the stock. If Earnings Radar is not on for that stock, Claude asks whether to turn it on, and turns it on only after you say yes. AstraEye then prepares research on the trading day before each report date the company announces and again after the report, and emails each one to you.
+An AstraEye Labs account is needed; a free plan is available.
+
+1. Ask, for example: "Prepare an earnings preview for Nvidia from AstraEye Labs."
+2. Claude looks the stock up, reads your earnings calendar, and reads the newest Earnings Radar report for the stock. If Earnings Radar is not on for that stock, Claude asks whether to turn it on, and turns it on only after you say yes. AstraEye then prepares research on the trading day before each report date the company announces and again after the report, and emails each one to you.
 
 Guide: [Earnings preview for a U.S. stock inside ChatGPT or Claude](https://astraeyelabs.io/guides/earnings-preview-in-chatgpt-and-claude).
 
