@@ -149,8 +149,14 @@ SAGE and action tools (scope `sage:chat`, off by default and chosen on the conse
 
 ## About this repository
 
-This repository holds documentation and the server's registry metadata (`server.json`) only. The server itself
-runs at `https://astraeyelabs.io/mcp`; its source is not published here.
+This repository holds documentation, the server's registry metadata (`server.json`) and the plugins in `plugins/`.
+The server itself runs at `https://astraeyelabs.io/mcp`; its source is not published here.
+
+## License
+
+The files in this repository are under the MIT License (see `LICENSE`). The license does not cover the AstraEye Labs
+service, its research and reports, or the AstraEye Labs name and logo. Using the service is governed by the
+[Terms of Service](https://astraeyelabs.io/terms).
 
 Support: support@astraeyelabs.io · [astraeyelabs.io](https://astraeyelabs.io)
 
