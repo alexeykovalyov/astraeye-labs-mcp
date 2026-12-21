@@ -24,7 +24,7 @@ Guide: [Earnings preview for a U.S. stock inside ChatGPT or Claude](https://astr
 
 ## Data
 
-The plugin itself stores nothing and runs no code. It contains one skill (instructions for Claude) and the address of the AstraEye Labs connector. When you use it, Claude sends the stock names you ask about and its tool calls to AstraEye Labs over your own signed-in connection, and reads back your earnings calendar and research reports. It sends nothing to any other service. Privacy policy: https://astraeyelabs.io/privacy. Support: support@astraeyelabs.io.
+The plugin itself stores nothing and runs no code. It contains one skill (instructions for Claude) and the address of the AstraEye Labs connector. When you use it, Claude sends the stock names you ask about and its tool calls to AstraEye Labs over your own signed-in connection, and reads back your earnings calendar and research reports. It sends nothing to any other service. Privacy policy: [astraeyelabs.io/privacy](https://astraeyelabs.io/privacy). Support: support@astraeyelabs.io.
 
 ## Not advice
 
