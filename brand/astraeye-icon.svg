@@ -1,0 +1,72 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#12274d"/>
+      <stop offset="45%" stop-color="#081530"/>
+      <stop offset="100%" stop-color="#01030a"/>
+    </radialGradient>
+    <filter id="ambient" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <filter id="glow-xl" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <filter id="glow-md" x="-100%" y="-250%" width="300%" height="600%">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+    <filter id="glow-sm" x="-80%" y="-160%" width="260%" height="420%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="star-glow" x="-80%" y="-250%" width="260%" height="600%">
+      <feGaussianBlur stdDeviation="16" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="iris-fill" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(90,150,255,0.30)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- Center the eye (native center 768,185) into the 1024 square -->
+  <g transform="translate(512 512) scale(1.9) translate(-768 -185)">
+
+    <!-- Ambient halo -->
+    <ellipse cx="768" cy="185" rx="260" ry="140" fill="rgba(55,110,255,0.28)" filter="url(#ambient)"/>
+
+    <!-- 0.85 horizontal scale group (matches component) -->
+    <g transform="translate(768 0) scale(0.85 1) translate(-768 0)">
+      <!-- Star / reticle glow -->
+      <path d="M 768,88 L 772.5,181 L 988,185 L 772.5,189 L 768,282 L 763.5,189 L 548,185 L 763.5,181 Z" fill="rgba(80,130,255,0.35)" filter="url(#glow-xl)"/>
+      <path d="M 768,88 L 772.5,181 L 988,185 L 772.5,189 L 768,282 L 763.5,189 L 548,185 L 763.5,181 Z" fill="rgba(100,150,255,0.25)" filter="url(#glow-md)" opacity="0.7"/>
+
+      <!-- Eye interior fill -->
+      <path d="M 593,185 C 640,141 710,125 768,125 C 826,125 896,141 943,185 C 896,229 826,247 768,247 C 710,247 640,229 593,185 Z" fill="url(#iris-fill)"/>
+
+      <!-- Inner scanner ring -->
+      <path d="M 668,185 C 687,162 749,153 768,153 C 787,153 849,162 868,185 C 849,208 787,217 768,217 C 749,217 687,208 668,185" fill="none" stroke="rgba(140,185,255,0.45)" stroke-width="1.6"/>
+
+      <!-- Eye outline — glow layer -->
+      <path d="M 593,185 C 640,141 710,125 768,125 C 826,125 896,141 943,185 C 896,229 826,247 768,247 C 710,247 640,229 593,185 Z" fill="none" stroke="rgba(180,210,255,0.80)" stroke-width="5" filter="url(#glow-md)"/>
+
+      <!-- Eye outline — crisp layer -->
+      <path d="M 593,185 C 640,141 710,125 768,125 C 826,125 896,141 943,185 C 896,229 826,247 768,247 C 710,247 640,229 593,185 Z" fill="none" stroke="rgba(240,248,255,0.95)" stroke-width="2.4" stroke-linejoin="round"/>
+
+      <!-- Reticle ticks -->
+      <line x1="768" y1="111" x2="768" y2="125" stroke="rgba(200,222,255,0.65)" stroke-width="1.6"/>
+      <line x1="768" y1="247" x2="768" y2="261" stroke="rgba(200,222,255,0.65)" stroke-width="1.6"/>
+      <line x1="579" y1="185" x2="593" y2="185" stroke="rgba(200,222,255,0.65)" stroke-width="1.6"/>
+      <line x1="943" y1="185" x2="957" y2="185" stroke="rgba(200,222,255,0.65)" stroke-width="1.6"/>
+    </g>
+
+    <!-- Center glows -->
+    <circle cx="768" cy="185" r="28" fill="rgba(220,236,255,0.75)" filter="url(#glow-md)"/>
+    <circle cx="768" cy="185" r="13" fill="rgba(230,242,255,0.90)" filter="url(#glow-sm)"/>
+    <circle cx="768" cy="185" r="5" fill="#ffffff" filter="url(#star-glow)"/>
+    <circle cx="768" cy="185" r="2" fill="rgba(2,8,24,0.85)"/>
+  </g>
+</svg>
