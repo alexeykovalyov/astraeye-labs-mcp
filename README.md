@@ -12,14 +12,14 @@ the analysis catalog and research templates, read the public research library, s
 stocks they follow, follow a run and ask SAGE about their research. With the member's permission it can also
 change their watchlist, projects and Earnings Radar stocks, and price and start new research.
 
-[![AstraEye Labs MCP connector](https://glama.ai/mcp/connectors/io.astraeyelabs/research/badges/score.svg)](https://glama.ai/mcp/connectors/io.astraeyelabs/research)
+[AstraEye Labs on Glama](https://glama.ai/mcp/connectors/io.astraeyelabs/research)
 
 | | |
 | --- | --- |
-| Server URL | `https://astraeyelabs.io/mcp` |
+| Server URL | [astraeyelabs.io/mcp](https://astraeyelabs.io/mcp) |
 | Transport | Streamable HTTP (stateless, JSON) |
 | Sign-in | OAuth 2.1 with PKCE, to the member's own AstraEye Labs account |
-| Official MCP Registry | [`io.astraeyelabs/research`](https://registry.modelcontextprotocol.io/v0/servers?search=io.astraeyelabs) |
+| Official MCP Registry | [io.astraeyelabs/research](https://registry.modelcontextprotocol.io/v0/servers?search=io.astraeyelabs) |
 | Documentation | [astraeyelabs.io/research-api](https://astraeyelabs.io/research-api) |
 | For AI assistants | [astraeyelabs.io/llms.txt](https://astraeyelabs.io/llms.txt) |
 
@@ -74,7 +74,7 @@ page there.
 
 ## Earnings preview plugin for Claude
 
-[`plugins/astraeye-earnings-preview`](plugins/astraeye-earnings-preview) is a Claude plugin: one skill,
+[AstraEye Earnings Preview](plugins/astraeye-earnings-preview) is a Claude plugin: one skill,
 `earnings-preview`, and this connector. Ask "Prepare an earnings preview for Nvidia from AstraEye Labs." and Claude
 reads the stock's next report date (announced or projected), its moves after past reports, how long each took to
 settle and the Volatility Outlook, from the member's Earnings Radar reports.
@@ -134,7 +134,7 @@ SAGE and action tools (scope `sage:chat`, off by default and chosen on the conse
 ## About this repository
 
 This repository holds documentation, the server's registry metadata and the plugins in `plugins/`.
-The server itself runs at `https://astraeyelabs.io/mcp`; its source is not published here.
+The server itself runs at astraeyelabs.io/mcp; its source is not published here.
 
 ## License
 
@@ -142,7 +142,7 @@ The files in this repository are under the MIT License (see `LICENSE`). The lice
 service, its research and reports, or the AstraEye Labs name and logo. Using the service is governed by the
 [Terms of Service](https://astraeyelabs.io/terms).
 
-Support: support@astraeyelabs.io · [astraeyelabs.io](https://astraeyelabs.io)
+Support: [astraeyelabs.io/contact](https://astraeyelabs.io/contact)
 
 ---
 
