@@ -1,8 +1,9 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.astraeyelabs/research",
-  "description": "Score Your Portfolio: each stock's AstraEye Score, plus sourced AI research on stocks and crypto.",
+  "description": "AI research on U.S. stocks, ETFs and crypto: your reports, their methods and Earnings Radar.",
   "title": "AstraEye Labs",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "repository": {
     "url": "https://github.com/alexeykovalyov/astraeye-labs-mcp",
     "source": "github"
