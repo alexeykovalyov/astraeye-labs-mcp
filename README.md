@@ -7,7 +7,7 @@ scientists compute figures in code from licensed market data, and SAGE, the rese
 from their findings, listing the data sources it used and what the data could not show.
 
 This repository documents the AstraEye Labs **remote MCP server**. It lets an AI assistant (ChatGPT, Claude,
-Gemini, Perplexity, Grok or any MCP client) read a member's finished research reports and their methods, browse
+Gemini, Perplexity or Grok) read a member's finished research reports and their methods, browse
 the analysis catalog and research templates, read the public research library, see the earnings calendar of the
 stocks they follow, follow a run and ask SAGE about their research. With the member's permission it can also
 change their watchlist, projects and Earnings Radar stocks, and price and start new research.
@@ -45,12 +45,13 @@ and
 ## Who can use it
 
 Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
-jurisdiction). On the free plan the connector serves the member's own reports, the public research library,
-the analysis catalog (`list_analyses`, `get_analysis`), `find_assets` and Earnings Radar; every other tool answers
-that it is not available on the current plan. The full
-set of tools needs the Space Analyst plan or above. New accounts start with a 7-day trial with no card. Current
-plans: [astraeyelabs.io/subscribe](https://astraeyelabs.io/subscribe). It works in Claude, ChatGPT, Gemini,
-Perplexity and Grok: [astraeyelabs.io/research-api](https://astraeyelabs.io/research-api).
+jurisdiction). The connector works on every plan. On the free plan, an assistant using it reads your own
+reports, the public research library, the analysis catalog and the research templates, and, with SAGE chat and actions
+allowed, changes your watchlist and research projects, starts research runs at a price you agree to, asks SAGE and turns
+Earnings Radar on or off for a stock you name, using your own Astra Credits within the daily credit limit you set. New
+accounts start with a 7-day trial with no card. Current plans:
+[astraeyelabs.io/subscribe](https://astraeyelabs.io/subscribe). It works in Claude, ChatGPT, Gemini, Perplexity and
+Grok: [astraeyelabs.io/research-api](https://astraeyelabs.io/research-api).
 
 ## Use it
 
@@ -79,6 +80,23 @@ page there.
 reads the stock's next report date (announced or projected), its moves after past reports, how long each took to
 settle and the Volatility Outlook, from the member's Earnings Radar reports.
 
+## Plugin for Grok Bot and Cursor
+
+This repository is also a plugin in Cursor's format ([`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json)): the
+AstraEye Labs connector and the same `earnings-preview` skill, with no code of its own. Where it is listed, it reads the
+same research as the connector, with the same permissions and daily credit limit; the
+[connection guide](https://astraeyelabs.io/research-api) covers each assistant.
+
+**What it costs.** The plugin is free. Which tools work depends on your AstraEye Labs plan; reading your reports and the
+public research library works on the free plan. Asking SAGE and starting research use Astra Credits from your plan,
+never more in a day than the limit you set. A research run is priced before it starts, some runs also need your
+approval in AstraEye, and a run never starts above its quoted price. Whether the app also asks you before each action
+is set in the app itself.
+
+**What it reads.** Your questions and tool calls go to AstraEye Labs on your behalf, and what comes back is read by the
+app you use, under your agreement with that app. See the
+[AstraEye Labs privacy policy](https://astraeyelabs.io/privacy).
+
 ## Tools
 
 Read tools (scope `research:read`):
@@ -102,7 +120,7 @@ Read tools (scope `research:read`):
 | `list_public_reports` | The public research library: reports anyone can read, newest first |
 | `get_earnings_calendar` | The next earnings report dates of the stocks the member follows, with the figures already computed on each |
 
-SAGE and action tools (scope `sage:chat`, off by default and chosen on the consent screen):
+SAGE and action tools (scope `sage:chat`, a separate permission you can clear on the consent screen):
 
 | Tool | What it does |
 | --- | --- |
@@ -125,7 +143,7 @@ SAGE and action tools (scope `sage:chat`, off by default and chosen on the conse
 
 - Sign-in is to the member's own account, with a consent screen and a step-up confirmation. Nothing is shared
   across accounts.
-- By default a connection can only read. With the SAGE chat permission, every answer and every run spends Astra
+- Without the SAGE chat permission a connection can only read. With it, every answer and every run spends Astra
   Credits only within the daily credit limit the member chose for that connection.
 - Each tool that changes something is marked as an action, so assistants that ask before actions will ask the
   member first.

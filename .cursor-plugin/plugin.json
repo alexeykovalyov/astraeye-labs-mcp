@@ -1,0 +1,16 @@
+{
+  "name": "astraeye-labs",
+  "displayName": "AstraEye Labs",
+  "version": "1.0.0",
+  "description": "AI research on U.S. stocks, ETFs and crypto from AstraEye Labs: read summaries of your finished reports and the public research library, see the method behind each analysis where available, and use Earnings Radar. The plugin is free. With an eligible AstraEye Labs plan and permission it can also ask SAGE and request new research, using credits within the daily limit you set; research runs are quoted first. Informational research, not investment advice.",
+  "author": { "name": "AstraEye Labs LLC", "email": "support@astraeyelabs.io" },
+  "publisher": "AstraEye Labs LLC",
+  "homepage": "https://astraeyelabs.io/research-api",
+  "repository": "https://github.com/alexeykovalyov/astraeye-labs-mcp",
+  "license": "MIT",
+  "logo": "brand/astraeye-icon.svg",
+  "keywords": ["stocks", "etf", "crypto", "research", "earnings", "mcp"],
+  "category": "finance-and-legal",
+  "skills": "./plugins/astraeye-earnings-preview/skills/",
+  "mcpServers": "./plugins/astraeye-earnings-preview/.mcp.json"
+}
