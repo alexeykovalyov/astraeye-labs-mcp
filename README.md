@@ -12,14 +12,14 @@ the analysis catalog and research templates, read the public research library, s
 stocks they follow, follow a run and ask SAGE about their research. With the member's permission it can also
 change their watchlist, projects and Earnings Radar stocks, and price and start new research.
 
-[![AstraEye Labs MCP connector](https://glama.ai/mcp/connectors/io.astraeyelabs/research/badges/score.svg)](https://glama.ai/mcp/connectors/io.astraeyelabs/research)
+[AstraEye Labs on Glama](https://glama.ai/mcp/connectors/io.astraeyelabs/research)
 
 | | |
 | --- | --- |
-| Server URL | `https://astraeyelabs.io/mcp` |
+| Server URL | [astraeyelabs.io/mcp](https://astraeyelabs.io/mcp) |
 | Transport | Streamable HTTP (stateless, JSON) |
 | Sign-in | OAuth 2.1 with PKCE, to the member's own AstraEye Labs account |
-| Official MCP Registry | [`io.astraeyelabs/research`](https://registry.modelcontextprotocol.io/v0/servers?search=io.astraeyelabs) |
+| Official MCP Registry | [io.astraeyelabs/research](https://registry.modelcontextprotocol.io/v0/servers?search=io.astraeyelabs) |
 | Documentation | [astraeyelabs.io/research-api](https://astraeyelabs.io/research-api) |
 | For AI assistants | [astraeyelabs.io/llms.txt](https://astraeyelabs.io/llms.txt) |
 
@@ -42,31 +42,19 @@ Guides:
 and
 [Stocks, ETFs and crypto in one AI research report](https://astraeyelabs.io/guides/stocks-and-crypto-in-one-report).
 
-## Connect it
+## Who can use it
 
-Each connection is made from the assistant: you add the server URL, sign in to AstraEye Labs when it asks, and
-choose what the assistant may do. A connection is separate from a personal API token and can be disconnected on
-its own in AstraEye Labs settings.
-
-- **Claude**: add a custom connector with the server URL `https://astraeyelabs.io/mcp`.
-- **ChatGPT**: open Plugins, choose the plus button, name it AstraEye, and enter the server URL under Connection.
-  Adding your own plugin can depend on your ChatGPT plan or workspace settings.
-- **Gemini** (web): add AstraEye as a custom app and enter the server URL. Custom apps need a Google AI Pro or
-  Ultra plan.
-- **Perplexity**: open Connectors, choose Custom connector, then Add MCP connector, and enter the server URL. Then
-  open the new connector and choose Add connector. Custom connectors need a Perplexity Pro plan or higher.
-- **Grok**: open Connectors, add a custom connector and enter the server URL.
-
-**Who can connect.** Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
+Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
 jurisdiction). On the free plan the connector serves the member's own reports, the public research library,
 the analysis catalog (`list_analyses`, `get_analysis`), `find_assets` and Earnings Radar; every other tool answers
 that it is not available on the current plan. The full
 set of tools needs the Space Analyst plan or above. New accounts start with a 7-day trial with no card. Current
-plans: [astraeyelabs.io/subscribe](https://astraeyelabs.io/subscribe).
+plans: [astraeyelabs.io/subscribe](https://astraeyelabs.io/subscribe). It works in Claude, ChatGPT, Gemini,
+Perplexity and Grok: [astraeyelabs.io/research-api](https://astraeyelabs.io/research-api).
 
 ## Use it
 
-Once connected, ask the assistant in your own words. For example:
+Ask the assistant in your own words. For example:
 
 - "Show me my latest AstraEye report on NVDA and what its data sources were."
 - "What does the AstraEye analysis Volatility Outlook measure, and what can it not support?"
@@ -86,14 +74,10 @@ page there.
 
 ## Earnings preview plugin for Claude
 
-[`plugins/astraeye-earnings-preview`](plugins/astraeye-earnings-preview) is a Claude plugin: one skill,
+[AstraEye Earnings Preview](plugins/astraeye-earnings-preview) is a Claude plugin: one skill,
 `earnings-preview`, and this connector. Ask "Prepare an earnings preview for Nvidia from AstraEye Labs." and Claude
 reads the stock's next report date (announced or projected), its moves after past reports, how long each took to
-settle and the Volatility Outlook, from the member's Earnings Radar reports. In Claude Code:
-
-```
-/plugin install astraeye-earnings-preview --marketplace alexeykovalyov/astraeye-labs-mcp
-```
+settle and the Volatility Outlook, from the member's Earnings Radar reports.
 
 ## Plugin for Grok Bot and Cursor
 
@@ -167,12 +151,12 @@ SAGE and action tools (scope `sage:chat`, a separate permission you can clear on
   Credits only within the daily credit limit the member chose for that connection.
 - Each tool that changes something is marked as an action, so assistants that ask before actions will ask the
   member first.
-- One active connection per assistant. Disconnect it any time in AstraEye Labs settings.
+- One active connection per assistant, which the member can end at any time in AstraEye Labs.
 
 ## About this repository
 
-This repository holds documentation, the server's registry metadata (`server.json`) and the plugins in `plugins/`.
-The server itself runs at `https://astraeyelabs.io/mcp`; its source is not published here.
+This repository holds documentation, the server's registry metadata and the plugins in `plugins/`.
+The server itself runs at astraeyelabs.io/mcp; its source is not published here.
 
 ## License
 
@@ -180,7 +164,7 @@ The files in this repository are under the MIT License (see `LICENSE`). The lice
 service, its research and reports, or the AstraEye Labs name and logo. Using the service is governed by the
 [Terms of Service](https://astraeyelabs.io/terms).
 
-Support: support@astraeyelabs.io · [astraeyelabs.io](https://astraeyelabs.io)
+Support: [astraeyelabs.io/contact](https://astraeyelabs.io/contact)
 
 ---
 
