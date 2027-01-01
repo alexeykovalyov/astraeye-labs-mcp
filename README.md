@@ -45,7 +45,7 @@ and
 ## Who can use it
 
 Any personal AstraEye Labs account (personal accounts only, 18+, not available in every
-jurisdiction). Connecting an assistant works on every plan. On the free plan, a connected assistant reads your own
+jurisdiction). The connector works on every plan. On the free plan, an assistant using it reads your own
 reports, the public research library, the analysis catalog and the research templates, and, with SAGE chat and actions
 allowed, changes your watchlist and research projects, starts research runs at a price you agree to, asks SAGE and turns
 Earnings Radar on or off for a stock you name, using your own Astra Credits within the daily credit limit you set. New
@@ -83,23 +83,18 @@ settle and the Volatility Outlook, from the member's Earnings Radar reports.
 ## Plugin for Grok Bot and Cursor
 
 This repository is also a plugin in Cursor's format ([`.cursor-plugin/plugin.json`](.cursor-plugin/plugin.json)): the
-AstraEye Labs connector and the same `earnings-preview` skill. It has no code of its own and nothing to configure.
+AstraEye Labs connector and the same `earnings-preview` skill, with no code of its own. Where it is listed, it reads the
+same research as the connector, with the same permissions and daily credit limit; the
+[connection guide](https://astraeyelabs.io/research-api) covers each assistant.
 
-1. In Grok Bot, open **Connect apps**; in Cursor, open **Customize**. Search for AstraEye Labs and add it, once it is
-   listed there.
-2. Sign in to your AstraEye Labs account when it asks, and choose what the connection may do. If you allow SAGE chat
-   and actions, set how many credits a day it may spend. Grok Bot and Cursor share one connection, so connecting in the
-   second replaces the first.
-3. Ask, for example: "What does AstraEye's research library have on Microsoft?"
+**What it costs.** The plugin is free. Which tools work depends on your AstraEye Labs plan; reading your reports and the
+public research library works on the free plan. Asking SAGE and starting research use Astra Credits from your plan,
+never more in a day than the limit you set. A research run is priced before it starts, some runs also need your
+approval in AstraEye, and a run never starts above its quoted price. Whether the app also asks you before each action
+is set in the app itself.
 
-**What it costs.** The plugin is free, and AstraEye Labs charges nothing for installing or connecting it. Which tools
-work depends on your AstraEye Labs plan; reading your reports and the public research library works on the free plan.
-Asking SAGE and starting research use Astra Credits from your plan, never more in a day than the limit you set. A
-research run is priced before it starts, some runs also need your approval in AstraEye, and a run never starts above
-its quoted price. Whether the app also asks you before each action is set in the app itself.
-
-**What it reads.** Your questions and tool calls go to AstraEye Labs over your own signed-in connection, and what comes
-back is read by the app you use, under your agreement with that app. See the
+**What it reads.** Your questions and tool calls go to AstraEye Labs on your behalf, and what comes back is read by the
+app you use, under your agreement with that app. See the
 [AstraEye Labs privacy policy](https://astraeyelabs.io/privacy).
 
 ## Tools
